@@ -4,7 +4,7 @@ To minimize the risk of incorrect preprocessing, it is crucial to perform the fo
 
 * Cross-check the total length of the data with the duration of visual stimulation.
 * Sanity checks if whitenoise data is part of the dataset
-* * Calculate the spatio-temporal receptive fields.
+  * Calculate the spatio-temporal receptive fields.
   * Verify that the temporal receptive fields indicate response latency within the expected range for the light levels used during recordings.
   * Verify that the spatial receptive field diameter is within the expected range for that cell type and light level.
 
