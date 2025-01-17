@@ -7,5 +7,8 @@ To minimize the risk of incorrect preprocessing, it is crucial to perform the fo
   * Calculate the spatio-temporal receptive fields.
   * Verify that the temporal receptive fields indicate response latency within the expected range for the light levels used during recordings.
   * Verify that the spatial receptive field diameter is within the expected range for that cell type and light level.
+* Confirm some important meta-info from the person who packed the data
+  * Sampling rate of both the responses and the stimulus
+  * If stimulus array is larger than response array, then how to trim the stimulus array.
 
 
